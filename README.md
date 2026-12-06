@@ -4,7 +4,13 @@
 
 An end-to-end Machine Learning project that predicts health insurance premiums based on individual health, demographic, and lifestyle-related information. The application helps users estimate their insurance costs through an interactive and user-friendly web interface.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10+-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Machine-Learning-orange](https://img.shields.io/badge/Machine-Learning-orange)" />   \<img src="[https://img.shields.io/badge/Scikit--Learn-ML-yellow?logo=scikitlearn](https://img.shields.io/badge/Scikit--Learn-ML-yellow?logo=scikitlearn)" />   \<img src="[https://img.shields.io/badge/MLflow-Experiment%20Tracking-blue?logo=mlflow](https://img.shields.io/badge/MLflow-Experiment%20Tracking-blue?logo=mlflow)" />   \<img src="[https://img.shields.io/badge/Streamlit-Deployed-red?logo=streamlit](https://img.shields.io/badge/Streamlit-Deployed-red?logo=streamlit)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Machine-Learning-orange">
+  <img src="https://img.shields.io/badge/Scikit--Learn-ML-yellow?logo=scikitlearn">
+  <img src="https://img.shields.io/badge/MLflow-Experiment%20Tracking-blue?logo=mlflow">
+  <img src="https://img.shields.io/badge/Streamlit-Deployed-red?logo=streamlit">
+</p>
 
 ---
 
@@ -87,7 +93,7 @@ The model performance is evaluated using suitable regression metrics.
 \<!-- Add your application screenshot here -->
 
 \<p align="center">
-&#x20; \<img src="app_screenshot.png" width="850" alt="Health Premium Prediction Application"/>
+&#x20; \<img src="/Users/manishsangwan/Downloads/pro.jpeg" width="850" alt="Health Premium Prediction Application"/>
 \</p>
 
 ---
