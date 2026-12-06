@@ -92,10 +92,9 @@ The model performance is evaluated using suitable regression metrics.
 
 \<!-- Add your application screenshot here -->
 
-\<p align="center">
-&#x20; \<img src="/Users/manishsangwan/Downloads/pro.jpeg" width="850" alt="Health Premium Prediction Application"/>
-\</p>
-
+<p align="center">
+  <img src="pro.webp" width="850">
+</p>
 ---
 
 ## 📂 Project Structure
