@@ -92,8 +92,10 @@ The model performance is evaluated using suitable regression metrics.
 
 \<!-- Add your application screenshot here -->
 
+## 🖥️ Application Preview
+
 <p align="center">
-  <img src="pro.webp" width="850">
+  <img src="./pro.jpeg" width="850" alt="Health Insurance Cost Predictor">
 </p>
 ---
 
